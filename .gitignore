@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+venv/
+ENV/
+
+# Project Specific
+logs/*.log
+secure_vault/*.zip
+secure_vault/*.json
+.DS_Store
