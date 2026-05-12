@@ -152,7 +152,7 @@ def start_monitoring():
     target_directory = os.path.join(project_root, "important_data")
     vault_directory = os.path.join(project_root, "secure_vault")
     
-    print(f"\n{CYAN}{BOLD}--- CYBER SECURITY OPERATIONS CENTER (CSOC) ---{RESET}")
+    print(f"\n{CYAN}{BOLD}--- GUARDIANSHIELD: CYBER SECURITY OPERATIONS CENTER ---{RESET}")
     print(f"{BLUE}[STATUS]{RESET} Active Monitoring: {target_directory}")
     print(f"{BLUE}[STATUS]{RESET} Waiting for threats...")
     

@@ -1,4 +1,4 @@
-# Ransomware Response & Recovery System
+# GuardianShield: Automated Ransomware Response System
 ## SENG 473 - Information Security Final Project
 
 ### 🛡️ Team: TrustGuardians
@@ -9,7 +9,7 @@
 ---
 
 ## 📌 Project Overview
-This project demonstrates a proactive defense mechanism against ransomware attacks. It features a dual-component architecture consisting of a **Simulated Ransomware (Attacker)** and an **Automated Response System (Defender)**.
+**GuardianShield** is a proactive defense mechanism against ransomware attacks. It features a dual-component architecture consisting of a **Simulated Ransomware (Attacker)** and an **Automated Response System (Defender)**.
 
 The core objective is to detect encryption-based threats in real-time and restore data integrity using secure backups verified by SHA-256 hashing, eliminating the need to pay any ransom.
 
@@ -18,7 +18,7 @@ The core objective is to detect encryption-based threats in real-time and restor
 *   **Automated Recovery**: Instantly removes malicious files and restores data from a secure vault.
 *   **Integrity Verification**: Employs SHA-256 hashing to verify that restored data is bit-for-bit identical to the original.
 *   **Audit Logging**: Detailed security event logging for forensic analysis.
-*   **CSOC Visuals**: Professional terminal interface for security operation visibility.
+*   **Professional UI**: Enhanced terminal interface for security operation visibility.
 
 ## 📂 Project Structure
 ```text
