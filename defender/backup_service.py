@@ -36,7 +36,7 @@ def calculate_sha256(file_path):
 
 def create_secure_backup():
     """Takes a secure snapshot of important_data and stores it in secure_vault with integrity manifest."""
-    print(f"{BLUE}[BACKUP SERVICE]{RESET} Starting secure backup process...")
+    print(f"{BLUE}[ARRIS - BACKUP]{RESET} Starting secure backup process...")
     logging.info("Backup process initiated.")
     
     source_dir = os.path.join(project_root, "important_data")
